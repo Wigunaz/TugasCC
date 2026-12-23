@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservasi Hotel Mini</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Reservasi Hotel Mini</h1>
+    <p>Prototype Modul 5 — frontend sederhana, akan dipoles kemudian.</p>
+
+    <form id="reservation-form">
+      <label>Nama tamu <input name="guest_name" required></label>
+      <label>Nomor kamar <input name="room_number" required></label>
+      <label>Check-in <input name="check_in" type="date" required></label>
+      <label>Check-out <input name="check_out" type="date" required></label>
+      <button type="submit">Simpan Reservasi</button>
+    </form>
+
+    <p id="message"></p>
+    <h2>Daftar Reservasi</h2>
+    <ul id="reservation-list"></ul>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

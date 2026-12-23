@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.5; }
+main { max-width: 640px; margin: auto; }
+form { display: grid; gap: 12px; }
+label { display: grid; gap: 4px; }
+input, button { padding: 10px; font: inherit; }
+button { cursor: pointer; }
